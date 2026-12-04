@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- launchd equivalent of the systemd .service/.timer pair used on air01:
+       pro01 is macOS, so jobs run as per-user LaunchAgents. -->
+  <key>Label</key>
+  <string>local.server-schedulers.fetch-content-from-riverside</string>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/kd/tools/fetch-content-from-riverside</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/kd/tools/fetch-content-from-riverside/.venv/bin/python</string>
+    <string>main.py</string>
+  </array>
+
+  <!-- Daily at 07:00. If the Mac was asleep at that time, launchd runs the
+       job on wake (the analogue of systemd's Persistent=true). -->
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key>
+    <integer>7</integer>
+    <key>Minute</key>
+    <integer>0</integer>
+  </dict>
+
+  <!-- launchd does not create the log directory; install-pro01.sh does. -->
+  <key>StandardOutPath</key>
+  <string>/Users/kd/Library/Logs/server-schedulers/fetch-content-from-riverside.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/kd/Library/Logs/server-schedulers/fetch-content-from-riverside.log</string>
+</dict>
+</plist>
