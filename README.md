@@ -19,7 +19,7 @@ jobs/<job-name>/<job-name>.plist     # what to run and when (LaunchAgent)
 | `youtube-social` | air01 | Daily at 09:00 | `venv/bin/python3 main.py --group social` in `/home/kd/tools/upload-video-to-youtube` |
 | `youtube-segments` | air01 | Daily at 08:30 | `venv/bin/python3 main.py --group segments` in `/home/kd/tools/upload-video-to-youtube` |
 | `social-crosspost` | air01 | Daily at 10:00 | `.venv/bin/python main.py` in `/home/kd/tools/upload-videos-to-social-tool` |
-| `fetch-content-from-riverside` | pro01 | Daily at 07:00 | `.venv/bin/python main.py` in `/Users/kd/tools/fetch-content-from-riverside` |
+| `fetch-content-from-riverside` | pro01 | Daily at 19:00 | `.venv/bin/python main.py` in `/Users/kd/tools/fetch-content-from-riverside` |
 
 ## Deploying to a host
 

@@ -4,7 +4,7 @@
 
 ### Added
 
-- `fetch-content-from-riverside` job: launchd agent running `.venv/bin/python main.py` daily at 07:00 on pro01.
+- `fetch-content-from-riverside` job: launchd agent running `.venv/bin/python main.py` daily at 19:00 on pro01.
 - `installers/install-pro01.sh`: deploys pro01's jobs as per-user LaunchAgents and loads them with `launchctl`.
 - `tests/install-pro01.test.sh`: installer test using a stubbed `launchctl`.
 

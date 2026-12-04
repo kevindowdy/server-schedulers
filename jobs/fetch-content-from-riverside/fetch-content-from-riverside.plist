@@ -16,12 +16,12 @@
     <string>main.py</string>
   </array>
 
-  <!-- Daily at 07:00. If the Mac was asleep at that time, launchd runs the
+  <!-- Daily at 19:00. If the Mac was asleep at that time, launchd runs the
        job on wake (the analogue of systemd's Persistent=true). -->
   <key>StartCalendarInterval</key>
   <dict>
     <key>Hour</key>
-    <integer>7</integer>
+    <integer>19</integer>
     <key>Minute</key>
     <integer>0</integer>
   </dict>
